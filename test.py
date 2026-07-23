@@ -1,0 +1,2 @@
+from feature_extractor_image import extract_image_features
+extract_image_features('sdf')

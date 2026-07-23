@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environments and editors
+.env
+.env.*
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Training artifacts
+checkpoints/
+logs/
+results/
+resutls/
+SenstiveConetentresults/
+bk.txt
+pip
+
+# Temporary and uploaded media
+temp/
+*.mp4
+*.wav
+
+# Local datasets
+dataset/Sensitive Content Dataset/
+dataset/dataset_index.csv
+*.npz
+
+# Generated data
+*.pickle
+
+# Downloaded model assets
+*.ckpt
+*.pb
+*.tgz
+*.npy
+
+# OS files
+.DS_Store
+Thumbs.db
